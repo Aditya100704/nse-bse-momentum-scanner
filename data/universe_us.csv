@@ -1058,7 +1058,7 @@ EVLV,EVLV,"Evolv Technologies Holdings, Inc. - Class A Common Stock",NASDAQ
 EVO,EVO,Evotec SE - American Depositary Shares each representing 1/2 of one ordinary share,NASDAQ
 EVOX,EVOX,Evolution Global Acquisition Corp - Class A Ordinary Shares,NASDAQ
 EVRG,EVRG,"Evergy, Inc. - Common Stock",NASDAQ
-EVRL,EVRL,Everli Global Holdings - Class A Ordinary Shares,NASDAQ
+EVRL,EVRL,Everli Global Holdings - Class A Common Stock,NASDAQ
 EWAV,EWAV,East West Ave Acquisition Corp. - Common Stock,NASDAQ
 EWBC,EWBC,"East West Bancorp, Inc. - Common Stock",NASDAQ
 EWTX,EWTX,"Edgewise Therapeutics, Inc. - Common Stock",NASDAQ
@@ -2356,7 +2356,6 @@ PAYX,PAYX,"Paychex, Inc. - Common Stock",NASDAQ
 PBAM,PBAM,"Private Bancorp of America, Inc. - Common Stock",NASDAQ
 PBFS,PBFS,"Pioneer Bancorp, Inc. - Common Stock",NASDAQ
 PBHC,PBHC,"Pathfinder Bancorp, Inc. - Common Stock",NASDAQ
-PBK,PBK,PowerBank Corporation - Common Stock,NASDAQ
 PBLS,PBLS,"Parabilis Medicines, Inc. - Common Stock",NASDAQ
 PBM,PBM,Psyence Biomedical Ltd. - Common Shares,NASDAQ
 PBYI,PBYI,Puma Biotechnology Inc - Common Stock,NASDAQ
@@ -2455,6 +2454,7 @@ POM,POM,POMDOCTOR LIMITED - Class A Ordinary Shares,NASDAQ
 PONO,PONO,"Pono Capital Four, Inc. - Class A Ordinary Shares",NASDAQ
 PONY,PONY,Pony AI Inc. - American Depositary Shares,NASDAQ
 POOL,POOL,Pool Corporation - Common Stock,NASDAQ
+POWB,POWB,PowerBank Corporation - Common Stock,NASDAQ
 POWI,POWI,"Power Integrations, Inc. - Common Stock",NASDAQ
 POWL,POWL,"Powell Industries, Inc. - Common Stock",NASDAQ
 POWW,POWW,Outdoor Holding Company - Common Stock,NASDAQ
@@ -3763,7 +3763,6 @@ BOE,BOE,Blackrock Enhanced Global Dividend Trust Common Shares of Beneficial Int
 BOH,BOH,Bank of Hawaii Corporation Common Stock,NYSE
 BOOT,BOOT,"Boot Barn Holdings, Inc. Common Stock",NYSE
 BORR,BORR,Borr Drilling Limited Common Shares,NYSE
-BOW,BOW,Bowhead Specialty Holdings Inc. Common Stock,NYSE
 BOX,BOX,"Box, Inc. Class A Common Stock",NYSE
 BP,BP,BP p.l.c. Common Stock,NYSE
 BPRE,BPRE,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,NYSE
@@ -4014,7 +4013,7 @@ CW,CW,Curtiss-Wright Corporation Common Stock,NYSE
 CWEN,CWEN,"Clearway Energy, Inc. Class C Common Stock",NYSE
 CWH,CWH,"Camping World Holdings, Inc. Class A Common Stock",NYSE
 CWK,CWK,Cushman & Wakefield Ltd. Common Shares,NYSE
-CWT,CWT,California Water Service Group Common Stock,NYSE
+CWT,CWT,Watermark Utilities Common Stock,NYSE
 CX,CX,"Cemex, S.A.B. de C.V. Sponsored ADR",NYSE
 CXM,CXM,"Sprinklr, Inc. Class A Common Stock",NYSE
 CXT,CXT,"Crane NXT, Co. Common Stock",NYSE
@@ -4102,7 +4101,6 @@ DTE,DTE,DTE Energy Company Common Stock,NYSE
 DTF,DTF,DTF Tax-Free Income 2028 Term Fund Inc. Common Stock,NYSE
 DTM,DTM,"DT Midstream, Inc. Common Stock",NYSE
 DUK,DUK,Duke Energy Corporation (Holding Company) Common Stock,NYSE
-DV,DV,"DoubleVerify Holdings, Inc. Common Stock",NYSE
 DVA,DVA,DaVita Inc. Common Stock,NYSE
 DVN,DVN,Devon Energy Corporation Common Stock,NYSE
 DX,DX,"Dynex Capital, Inc. Common Stock",NYSE
@@ -4937,7 +4935,7 @@ NBHC,NBHC,National Bank Holdings Corporation Common Stock,NYSE
 NBR,NBR,Nabors Industries Ltd.,NYSE
 NBXG,NBXG,Neuberger Next Generation Connectivity Fund Inc. Common Stock,NYSE
 NC,NC,"NACCO Industries, Inc. Common Stock",NYSE
-NCA,NCA,Nuveen California Municipal Value Fund,NYSE
+NCA,NCA,Nuveen California Municipal Income Fund Common Stock,NYSE
 NCDL,NCDL,Nuveen Churchill Direct Lending Corp. Common Stock,NYSE
 NCLH,NCLH,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,NYSE
 NCV,NCV,Virtus Convertible & Income Fund Common Shares of Beneficial Interest,NYSE
@@ -4988,7 +4986,7 @@ NMZ,NMZ,"Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par v
 NNI,NNI,"Nelnet, Inc. Common Stock",NYSE
 NNN,NNN,"NNN REIT, Inc. Common Stock",NYSE
 NNVC,NNVC,"NanoViricides, Inc. Common Stock",AMEX
-NNY,NNY,Nuveen New York Municipal Value Fund Common Stock,NYSE
+NNY,NNY,Nuveen New York Municipal Income Fund Common Stock,NYSE
 NOA,NOA,North American Construction Group Ltd. Common Shares (no par),NYSE
 NOAH,NOAH,Noah Holdings Limited American Depositary Shares,NYSE
 NOC,NOC,Northrop Grumman Corporation Common Stock,NYSE
