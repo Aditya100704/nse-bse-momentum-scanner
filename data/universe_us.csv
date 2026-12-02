@@ -777,7 +777,6 @@ CRIS,CRIS,"Curis, Inc. - Common Stock",NASDAQ
 CRMD,CRMD,CorMedix Inc. - Common Stock,NASDAQ
 CRML,CRML,Critical Metals Corp. - Ordinary Shares,NASDAQ
 CRMN,CRMN,Skyline Builders Group Holding Limited - Class A Ordinary Shares,NASDAQ
-CRMT,CRMT,"America's Car-Mart, Inc. - Common Stock",NASDAQ
 CRNC,CRNC,Cerence Inc. - Common Stock,NASDAQ
 CRNT,CRNT,Ceragon Networks Ltd. - Ordinary Shares,NASDAQ
 CRON,CRON,Cronos Group Inc. - Common Share,NASDAQ
@@ -930,7 +929,6 @@ DRVN,DRVN,Driven Brands Holdings Inc. - Common Stock,NASDAQ
 DSAC,DSAC,Daedalus Special Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 DSC,DSC,DSC Holdings Ltd. - American Depositary Shares,NASDAQ
 DSGN,DSGN,"Design Therapeutics, Inc. - Common Stock",NASDAQ
-DSGR,DSGR,"Distribution Solutions Group, Inc. - Common Stock",NASDAQ
 DSGX,DSGX,The Descartes Systems Group Inc. - Common Stock,NASDAQ
 DSP,DSP,Viant Technology Inc. - common stock,NASDAQ
 DSWL,DSWL,"Deswell Industries, Inc. - Common Shares",NASDAQ
@@ -2287,7 +2285,7 @@ OPAL,OPAL,OPAL Fuels Inc. - Class A Common Stock,NASDAQ
 OPBK,OPBK,OP Bancorp - Common Stock,NASDAQ
 OPCH,OPCH,"Option Care Health, Inc. - Common Stock",NASDAQ
 OPEN,OPEN,Opendoor Technologies Inc  - Common Stock,NASDAQ
-OPHI,OPHI,CollPlant Biotechnologies Ltd. - Ordinary Shares,NASDAQ
+OPHI,OPHI,OptiPhi Computing Ltd. - Ordinary Shares,NASDAQ
 OPI,OPI,Office Properties Income Trust - Common shares of beneficial interest,NASDAQ
 OPK,OPK,"Opko Health, Inc. - Common Stock",NASDAQ
 OPNW,OPNW,"OpenWorld, Inc. - Common Stock",NASDAQ
@@ -2495,7 +2493,6 @@ PSHG,PSHG,Performance Shipping Inc. - Common Shares,NASDAQ
 PSIG,PSIG,PS International Group Ltd. - Ordinary Shares,NASDAQ
 PSIX,PSIX,"Power Solutions International, Inc. - Common Stock",NASDAQ
 PSMT,PSMT,"PriceSmart, Inc. - Common Stock",NASDAQ
-PSNL,PSNL,"Personalis, Inc. - Common Stock",NASDAQ
 PSNY,PSNY,Polestar Automotive Holding UK Limited - Class A ADS,NASDAQ
 PSNYW,PSNYW,Polestar Automotive Holding UK Limited - Class C-1 ADS (ADW),NASDAQ
 PSQL,PSQL,Pasqal Holding SA - Ordinary Shares,NASDAQ
@@ -3474,7 +3471,6 @@ AEO,AEO,"American Eagle Outfitters, Inc. Common Stock",NYSE
 AEON,AEON,"AEON Biopharma, Inc. Class A Common Stock",AMEX
 AER,AER,AerCap Holdings N.V. Ordinary Shares,NYSE
 AERO,AERO,"Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)",NYSE
-AES,AES,The AES Corporation Common Stock,NYSE
 AESI,AESI,Atlas Energy Solutions Inc. Common Stock,NYSE
 AEXA,AEXA,American Exceptionalism Acquisition Corp. A Class A Ordinary Shares,NYSE
 AFB,AFB,AllianceBernstein National Municipal Income Fund Inc,NYSE
@@ -4535,7 +4531,6 @@ HYI,HYI,Western Asset High Yield Opportunity Fund Inc. Common Stock,NYSE
 HYLN,HYLN,Hyliion Holdings Corp. Class A Common Stock,AMEX
 HYT,HYT,"Blackrock Corporate High Yield Fund, Inc. Common Stock",NYSE
 HZN,HZN,Bright Horizon Energy Corporation Common Stock,NYSE
-HZO,HZO,"MarineMax, Inc.  (FL) Common Stock",NYSE
 IAF,IAF,"abrdn Australia Equity Fund, Inc. Common Stock",AMEX
 IAG,IAG,Iamgold Corporation Ordinary Shares,NYSE
 IAUX,IAUX,i-80 Gold Corp. Common Shares,AMEX
@@ -4952,7 +4947,6 @@ NEXA,NEXA,Nexa Resources S.A. Common Shares,NYSE
 NFG,NFG,National Fuel Gas Company Common Stock,NYSE
 NFGC,NFGC,New Found Gold Corp Common Shares,AMEX
 NFJ,NFJ,"Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficial Interest",NYSE
-NG,NG,Novagold Resources Inc.,AMEX
 NGG,NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",NYSE
 NGS,NGS,"Natural Gas Services Group, Inc. Common Stock",NYSE
 NGVC,NGVC,"Natural Grocers by Vitamin Cottage, Inc. Common Stock",NYSE
@@ -5130,7 +5124,6 @@ PBF,PBF,PBF Energy Inc. Class A Common Stock,NYSE
 PBH,PBH,Prestige Consumer Healthcare Inc. Common Stock,NYSE
 PBI,PBI,Pitney Bowes Inc. Common Stock,NYSE
 PBR,PBR,Petroleo Brasileiro S.A. Petrobras ADS,NYSE
-PBT,PBT,Permian Basin Royalty Trust Common Stock,NYSE
 PCF,PCF,High Income Securities Fund Common Stock,NYSE
 PCG,PCG,Pacific Gas & Electric Co. Common Stock,NYSE
 PCM,PCM,"PCM Fund, Inc. Common Stock",NYSE
@@ -5484,7 +5477,6 @@ SSB,SSB,SouthState Bank Corporation Common Stock,NYSE
 SSD,SSD,"Simpson Manufacturing Company, Inc. Common Stock",NYSE
 SSL,SSL,Sasol Ltd. American Depositary Shares,NYSE
 SSMR,SSMR,Sunshine Silver Mining & Refining Company Common Stock,NYSE
-SST,SST,"System1, Inc. Class A Common Stock",NYSE
 SSTK,SSTK,"Shutterstock, Inc. Common Stock",NYSE
 ST,ST,Sensata Technologies Holding plc Ordinary Shares,NYSE
 STAG,STAG,"Stag Industrial, Inc. Common Stock",NYSE
@@ -5701,7 +5693,6 @@ UVV,UVV,Universal Corporation Common Stock,NYSE
 UWMC,UWMC,UWM Holdings Corporation Class A Common Stock,NYSE
 V,V,Visa Inc.,NYSE
 VAC,VAC,Marriott Vacations Worldwide Corporation Common Stock,NYSE
-VAL,VAL,Valaris Limited Common Shares,NYSE
 VALE,VALE,VALE S.A.  American Depositary Shares Each Representing one common share,NYSE
 VATE,VATE,INNOVATE Corp. Common Stock,NYSE
 VBF,VBF,Invesco Bond Fund Common Stock,NYSE
