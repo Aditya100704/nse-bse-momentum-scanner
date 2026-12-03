@@ -98,6 +98,7 @@ AGNC,AGNC,AGNC Investment Corp. - Common Stock,NASDAQ
 AGNT,AGNT,"AGNT, Inc. - Common Stock",NASDAQ
 AGPU,AGPU,Axe Compute Inc. - Common Stock,NASDAQ
 AGRZ,AGRZ,Agroz Inc. - Class A Ordinary Shares,NASDAQ
+AGXI,AGXI,"Ace Green Holdings, Inc. - Common stock",NASDAQ
 AGYS,AGYS,"Agilysys, Inc. - Common Stock",NASDAQ
 AHCO,AHCO,AdaptHealth Corp.  - Common Stock,NASDAQ
 AHG,AHG,Akso Health Group - American Depositary Shares,NASDAQ
@@ -992,6 +993,7 @@ ELMT,ELMT,The Elmet Group Co. - Common Stock,NASDAQ
 ELOG,ELOG,Eastern International Ltd. - Ordinary Shares,NASDAQ
 ELOX,ELOX,"Eloxx Pharmaceuticals, Inc. - Common Stock",NASDAQ
 ELPW,ELPW,Elong Power Holding Limited - Class A Ordinary Shares,NASDAQ
+ELRY,ELRY,"Elroy Air, Inc. - Common Stock",NASDAQ
 ELTK,ELTK,Eltek Ltd. - Ordinary Shares,NASDAQ
 ELTX,ELTX,"Elicio Therapeutics, Inc. - Common Stock",NASDAQ
 ELUT,ELUT,"Elutia, Inc. - Class A Common Stock",NASDAQ
@@ -1602,7 +1604,6 @@ IPVV,IPVV,"InterPrivate Investment Partners V, Inc. - Class A Ordinary Shares",N
 IPW,IPW,iPower Inc. - Common Stock,NASDAQ
 IPWR,IPWR,Ideal Power Inc. - Common Stock,NASDAQ
 IPX,IPX,IperionX Limited - American Depositary Share,NASDAQ
-IPXG,IPXG,Inection Point Acquisition Corp. VII  - Class A Ordinary Shares,NASDAQ
 IQ,IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ
 IQMX,IQMX,IQM Quantum Computers Oyj - American Depositary Shares,NASDAQ
 IQST,IQST,iQSTEL Inc. - Common Stock,NASDAQ
@@ -2134,6 +2135,7 @@ NKLR,NKLR,Terra Innovatum Global N.V. - Ordinary shares,NASDAQ
 NKSH,NKSH,"National Bankshares, Inc. - Common Stock",NASDAQ
 NKTR,NKTR,Nektar Therapeutics - Common Stock,NASDAQ
 NKTX,NKTX,"Nkarta, Inc. - Common Stock",NASDAQ
+NLST,NLST,"Netlist, Inc. - Common Stock",NASDAQ
 NMAD,NMAD,"Nomad Power Solutions, Inc. - Common Stock",NASDAQ
 NMFC,NMFC,New Mountain Finance Corporation - Common Stock,NASDAQ
 NMIH,NMIH,NMI Holdings Inc - Common Stock,NASDAQ
@@ -2556,6 +2558,7 @@ QVCG,QVCG,"QVC Group, Inc. - Common Stock",NASDAQ
 QXL,QXL,Quantum X Labs Inc. - Common Stock,NASDAQ
 RACC,RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ
 RACD,RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ
+RACV,RACV,Research Alliance Corporation V - Ordinary Shares,NASDAQ
 RADX,RADX,Radiopharm Theranostics Limited - American Depositary Shares,NASDAQ
 RAIL,RAIL,"Freightcar America, Inc. - Common Stock",NASDAQ
 RAIN,RAIN,"Rain Enhancement Technologies Holdco, Inc. - Class A Common Stock",NASDAQ
@@ -2815,7 +2818,6 @@ SLBT,SLBT,SL Science Holding Limited - Ordinary Shares,NASDAQ
 SLDB,SLDB,Solid Biosciences Inc. - Common Stock,NASDAQ
 SLDE,SLDE,"Slide Insurance Holdings, Inc. - Common Stock",NASDAQ
 SLDP,SLDP,"Solid Power, Inc. - Class A Common Stock",NASDAQ
-SLE,SLE,"Super League Enterprise, Inc. - Common Stock",NASDAQ
 SLGB,SLGB,Smart Logistics Global Limited - Class A Ordinary Shares,NASDAQ
 SLGL,SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,NASDAQ
 SLM,SLM,SLM Corporation - Common Stock,NASDAQ
@@ -2934,6 +2936,7 @@ SUJA,SUJA,"Suja Life, Inc. - Class A Common Stock",NASDAQ
 SUMA,SUMA,SUMA Acquisition Corporation - Class A Ordinary Shares,NASDAQ
 SUNE,SUNE,"SUNation Energy, Inc. - Common Stock",NASDAQ
 SUNS,SUNS,"Sunrise Realty Trust, Inc. - Common Stock",NASDAQ
+SUPA,SUPA,"Superplanet, Inc. - Common Stock",NASDAQ
 SUPN,SUPN,"Supernus, Inc. - Common Stock",NASDAQ
 SUPX,SUPX,SuperX AI Technology Limited - Ordinary Shares,NASDAQ
 SURG,SURG,"SurgePays, Inc. - Common Stock",NASDAQ
@@ -2998,7 +3001,6 @@ TDUP,TDUP,ThredUp Inc. - Class A Common Stock,NASDAQ
 TDWD,TDWD,Tailwind 2.0 Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 TEAD,TEAD,Teads Holding Co. - Common Stock,NASDAQ
 TEAM,TEAM,Atlassian Corporation  - Class A Common Stock,NASDAQ
-TECH,TECH,Bio-Techne Corp - Common Stock,NASDAQ
 TECX,TECX,"Tectonic Therapeutic, Inc. - Common Stock",NASDAQ
 TELA,TELA,"TELA Bio, Inc. - Common stock",NASDAQ
 TELO,TELO,"Telomir Pharmaceuticals, Inc. - Common Stock",NASDAQ
@@ -3747,11 +3749,10 @@ BMN,BMN,BlackRock 2037 Municipal Target Term Trust Common Shares of Beneficial I
 BMNR,BMNR,"BitMine Immersion Technologies, Inc. Common Stock",NYSE
 BMO,BMO,Bank Of Montreal Common Stock,NYSE
 BMY,BMY,Bristol-Myers Squibb Company Common Stock,NYSE
-BN,BN,Brookfield Corporation Class A Limited Voting Shares,NYSE
+BN,BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,NYSE
 BNED,BNED,"Barnes & Noble Education, Inc Common Stock",NYSE
 BNL,BNL,"Broadstone Net Lease, Inc. Common Stock",NYSE
 BNS,BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,NYSE
-BNT,BNT,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,NYSE
 BNY,BNY,The Bank of New York Mellon Corporation Common Stock,NYSE
 BOBS,BOBS,"Bob's Discount Furniture, Inc. Common Stock",NYSE
 BOC,BOC,Boston Omaha Corporation Class A Common Stock,NYSE
@@ -4947,6 +4948,7 @@ NEXA,NEXA,Nexa Resources S.A. Common Shares,NYSE
 NFG,NFG,National Fuel Gas Company Common Stock,NYSE
 NFGC,NFGC,New Found Gold Corp Common Shares,AMEX
 NFJ,NFJ,"Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficial Interest",NYSE
+NG,NG,NovaGold Corp Voting Common Stock,NYSE
 NGG,NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",NYSE
 NGS,NGS,"Natural Gas Services Group, Inc. Common Stock",NYSE
 NGVC,NGVC,"Natural Grocers by Vitamin Cottage, Inc. Common Stock",NYSE
@@ -5022,7 +5024,7 @@ NUVB,NUVB,Nuvation Bio Inc. Class A Common Stock,NYSE
 NUW,NUW,Nuveen AMT-Free Municipal Value Fund,NYSE
 NVA,NVA,Nova Minerals Corp Common Stock,AMEX
 NVG,NVG,Nuveen AMT-Free Municipal Credit Income Fund,NYSE
-NVGS,NVGS,Navigator Holdings Ltd. Ordinary Shares (Marshall Islands),NYSE
+NVGS,NVGS,Navigator Gas plc Ordinary Shares,NYSE
 NVO,NVO,Novo Nordisk A/S Common Stock,NYSE
 NVR,NVR,"NVR, Inc. Common Stock",NYSE
 NVRI,NVRI,Enviri Corporation Common Stock,NYSE
@@ -5124,6 +5126,7 @@ PBF,PBF,PBF Energy Inc. Class A Common Stock,NYSE
 PBH,PBH,Prestige Consumer Healthcare Inc. Common Stock,NYSE
 PBI,PBI,Pitney Bowes Inc. Common Stock,NYSE
 PBR,PBR,Petroleo Brasileiro S.A. Petrobras ADS,NYSE
+PBT,PBT,"PBT Land and Minerals, Inc. Class A Common Stock",NYSE
 PCF,PCF,High Income Securities Fund Common Stock,NYSE
 PCG,PCG,Pacific Gas & Electric Co. Common Stock,NYSE
 PCM,PCM,"PCM Fund, Inc. Common Stock",NYSE
