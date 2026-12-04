@@ -590,7 +590,6 @@ CCD,CCD,Calamos Dynamic Convertible & Income Fund - Closed End Fund,NASDAQ
 CCEC,CCEC,Capital Clean Energy Carriers Corp. - Common Share,NASDAQ
 CCEP,CCEP,Coca-Cola Europacific Partners plc - Ordinary Shares,NASDAQ
 CCG,CCG,Cheche Group Inc. - Class A Ordinary Shares,NASDAQ
-CCHH,CCHH,CCH Holdings Ltd - Class A Ordinary Shares,NASDAQ
 CCII,CCII,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares,NASDAQ
 CCLD,CCLD,"CareCloud, Inc. - Common Stock",NASDAQ
 CCNE,CCNE,CNB Financial Corporation - Common Stock,NASDAQ
@@ -980,7 +979,7 @@ EGBN,EGBN,"Eagle Bancorp, Inc. - Common Stock",NASDAQ
 EGHA,EGHA,EGH Acquisition Corp. - Class A ordinary shares,NASDAQ
 EGHT,EGHT,8x8 Inc - Common stock,NASDAQ
 EH,EH,EHang Holdings Limited - ADS,NASDAQ
-EHGO,EHGO,Eshallgo Inc. - Class A Ordinary Shares,NASDAQ
+EHGO,EHGO,Eshallgo International Inc - Class A Ordinary Shares,NASDAQ
 EHLD,EHLD,Euroholdings Ltd. - Common Stock,NASDAQ
 EHTH,EHTH,"eHealth, Inc. - Common Stock",NASDAQ
 EIKN,EIKN,"Eikon Therapeutics, Inc. - Common Stock",NASDAQ
@@ -1108,6 +1107,7 @@ FDMM,FDMM,Freedom Metals Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 FDMT,FDMT,"4D Molecular Therapeutics, Inc. - Common Stock",NASDAQ
 FDSB,FDSB,"Fifth District Bancorp, Inc. - Common Stock",NASDAQ
 FDUS,FDUS,Fidus Investment Corporation - Closed End Fund,NASDAQ
+FDVS,FDVS,Foodverse Holding Limited - Class A Ordinary Shares,NASDAQ
 FEAM,FEAM,"5E Advanced Materials, Inc. - Common Stock",NASDAQ
 FEBO,FEBO,Fenbo Holdings Limited - Class A Ordinary Shares,NASDAQ
 FEIM,FEIM,"Frequency Electronics, Inc. - Common Stock",NASDAQ
@@ -4415,7 +4415,6 @@ GPC,GPC,Genuine Parts Company Common Stock,NYSE
 GPGI,GPGI,"GPGI, Inc. Class A Common Stock",NYSE
 GPI,GPI,"Group 1 Automotive, Inc. Common Stock",NYSE
 GPK,GPK,Graphic Packaging Holding Company,NYSE
-GPMT,GPMT,Granite Point Mortgage Trust Inc. Common Stock,NYSE
 GPN,GPN,Global Payments Inc. Common Stock,NYSE
 GPOR,GPOR,Gulfport Energy Corporation Common Shares,NYSE
 GPRK,GPRK,Geopark Ltd Common Shares,NYSE
@@ -5013,6 +5012,7 @@ NSP,NSP,"Insperity, Inc. Common Stock",NYSE
 NSRX,NSRX,Nasus Pharma Ltd. Ordinary Shares,AMEX
 NSTR,NSTR,"NorthStar Earth & Space Enterprises, Inc. Common Shares",AMEX
 NTB,NTB,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,NYSE
+NTH,NTH,"Nth Cycle Holdings, Inc. Common Stock",NYSE
 NTIP,NTIP,"Network-1 Technologies, Inc. Common Stock",AMEX
 NTR,NTR,Nutrien Ltd. Common Shares,NYSE
 NTST,NTST,NetSTREIT Corp. Common Stock,NYSE
@@ -5401,7 +5401,6 @@ SIG,SIG,Signet Jewelers Limited Common Shares,NYSE
 SII,SII,Sprott Inc. Common Shares,NYSE
 SIM,SIM,"Grupo Simec, S.A.B. de C.V. American Depositary Shares",AMEX
 SIND,SIND,Sinda Ltd. Common Stock,NYSE
-SITC,SITC,SITE Centers Corp. Common Stock,NYSE
 SITE,SITE,"SiteOne Landscape Supply, Inc. Common Stock",NYSE
 SJM,SJM,The J.M. Smucker Company Common Stock,NYSE
 SJT,SJT,San Juan Basin Royalty Trust Common Stock,NYSE
