@@ -84,7 +84,6 @@ AETR,AETR,Aetherion Technologies Inc. - Common Shares,NASDAQ
 AEVA,AEVA,"Aeva Technologies, Inc. - Common Stock",NASDAQ
 AEYE,AEYE,"AudioEye, Inc. - Common Stock",NASDAQ
 AFCG,AFCG,Advanced Flower Capital Inc. - Common Stock,NASDAQ
-AFJK,AFJK,"Aimei Health Technology Co., Ltd - Ordinary Share",NASDAQ
 AFRI,AFRI,Forafric Global PLC - Ordinary Shares,NASDAQ
 AFRM,AFRM,"Affirm Holdings, Inc. - Class A Common Stock",NASDAQ
 AFYA,AFYA,Afya Limited - Class A Common Shares,NASDAQ
@@ -397,7 +396,6 @@ BELFB,BELFB,Bel Fuse Inc. - Class B Common Stock,NASDAQ
 BENF,BENF,Beneficient - Class A Common Stock,NASDAQ
 BETR,BETR,Better Home & Finance Holding Company - Class A Common Stock,NASDAQ
 BFC,BFC,Bank First Corporation - Common Stock,NASDAQ
-BFLR,BFLR,"BlueFlare, Inc. - Common Stock",NASDAQ
 BFRG,BFRG,"Bullfrog AI Holdings, Inc. - Common Stock",NASDAQ
 BFRI,BFRI,Biofrontera Inc. - Common Stock,NASDAQ
 BFST,BFST,"Business First Bancshares, Inc. - Common Stock",NASDAQ
@@ -1641,7 +1639,6 @@ JAKK,JAKK,"JAKKS Pacific, Inc. - Common Stock",NASDAQ
 JANX,JANX,"Janux Therapeutics, Inc. - Common Stock",NASDAQ
 JATT,JATT,JATT II Acquisition Corp - Ordinary Shares,NASDAQ
 JAZZ,JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ
-JBDI,JBDI,JBDI Holdings Limited - Class A Ordinary Shares,NASDAQ
 JBHT,JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",NASDAQ
 JBIO,JBIO,"Jade Biosciences, Inc. - Common Stock",NASDAQ
 JBLU,JBLU,JetBlue Airways Corporation - Common Stock,NASDAQ
@@ -1725,7 +1722,7 @@ KRNT,KRNT,Kornit Digital Ltd. - Ordinary Shares,NASDAQ
 KRNY,KRNY,Kearny Financial - Common Stock,NASDAQ
 KROS,KROS,"Keros Therapeutics, Inc. - common stock",NASDAQ
 KRRO,KRRO,"Korro Bio, Inc. - Common Stock",NASDAQ
-KRSA,KRSA,"Korsana Biosciences, Inc. - Common Stock",NASDAQ
+KRSA,KRSA,"Korsana Biosciences, Inc. - Ordinary Shares",NASDAQ
 KRT,KRT,Karat Packaging Inc. - Common Stock,NASDAQ
 KRUS,KRUS,"Kura Sushi USA, Inc. - Class A Common Stock",NASDAQ
 KRYS,KRYS,"Krystal Biotech, Inc. - Common Stock",NASDAQ
@@ -2267,8 +2264,8 @@ OMCL,OMCL,"Omnicell, Inc. - Common Stock",NASDAQ
 OMDA,OMDA,"Omada Health, Inc. - Common Stock",NASDAQ
 OMER,OMER,Omeros Corporation - Common Stock,NASDAQ
 OMEX,OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",NASDAQ
-OMH,OMH,Ohmyhome Limited - Class A Ordinary Shares,NASDAQ
 OMSE,OMSE,OMS Energy Technologies Inc. - Ordinary Shares,NASDAQ
+OMSW,OMSW,Ohmyswift Limited - Class A Ordinary Shares,NASDAQ
 ON,ON,ON Semiconductor Corporation - Common Stock,NASDAQ
 ONB,ONB,Old National Bancorp - Common Stock,NASDAQ
 ONC,ONC,BeOne Medicines Ltd. - American Depositary Shares,NASDAQ
@@ -2627,6 +2624,7 @@ RIGL,RIGL,"Rigel Pharmaceuticals, Inc. - Common Stock",NASDAQ
 RILY,RILY,"BRC Group Holdings, Inc. - Common Stock",NASDAQ
 RIME,RIME,"Algorhythm Holdings, Inc. - Common Stock",NASDAQ
 RIOT,RIOT,"Riot Platforms, Inc. - Common Stock",NASDAQ
+RITR,RITR,Reitar Logtech Holdings Limited - Class A Ordinary Shares,NASDAQ
 RIVN,RIVN,"Rivian Automotive, Inc. - Class A Common Stock",NASDAQ
 RJET,RJET,Republic Airways Holdings Inc. - Common Stock,NASDAQ
 RKDA,RKDA,"Arcadia Biosciences, Inc. - Common Stock",NASDAQ
@@ -3427,6 +3425,7 @@ ZURA,ZURA,Zura Bio Limited - Class A Ordinary shares,NASDAQ
 ZVRA,ZVRA,"Zevra Therapeutics, Inc.  - Common Stock",NASDAQ
 ZYBT,ZYBT,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,NASDAQ
 ZYME,ZYME,Zymeworks Inc. - Common Stock,NASDAQ
+ZYMX,ZYMX,JBDI Holdings Limited - Class A Ordinary Shares,NASDAQ
 ZYN,ZYN,PTL LTD - Class A Ordinary Shares,NASDAQ
 A,A,"Agilent Technologies, Inc. Common Stock",NYSE
 AA,AA,Alcoa Corporation Common Stock,NYSE
@@ -4911,6 +4910,7 @@ MXF,MXF,"Mexico Fund, Inc. (The) Common Stock",NYSE
 MYE,MYE,"Myers Industries, Inc. Common Stock",NYSE
 MYI,MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock",NYSE
 MYN,MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",NYSE
+MYND,MYND,"Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",AMEX
 MYO,MYO,Myomo Inc. Common Stock,AMEX
 MZYX,MZYX,MOZAYYX Acquisition Corp. Class A Ordinary Shares,NYSE
 NABL,NABL,"N-able, Inc. Common Stock",NYSE
@@ -5421,6 +5421,7 @@ SM,SM,SM Energy Company Common Stock,NYSE
 SMA,SMA,"SmartStop Self Storage REIT, Inc. Common Stock",NYSE
 SMBK,SMBK,"SmartFinancial, Inc. Common Stock",NYSE
 SMC,SMC,Summit Midstream Corporation Common Stock,NYSE
+SMDS,SMDS,"DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",NYSE
 SMFG,SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),NYSE
 SMG,SMG,Scotts Miracle-Gro Company (The) Common Stock,NYSE
 SMHI,SMHI,SEACOR Marine Holdings Inc. Common Stock,NYSE
