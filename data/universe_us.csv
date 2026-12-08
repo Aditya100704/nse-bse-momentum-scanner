@@ -1213,7 +1213,6 @@ FTEK,FTEK,"Fuel Tech, Inc. - Common Stock",NASDAQ
 FTFT,FTFT,Future FinTech Group Inc. - Common Stock,NASDAQ
 FTH,FTH,"Faeth Therapeutics, Inc.  - Common Stock",NASDAQ
 FTHA,FTHA,Forefront Tech Holdings Acquisition Corp - Class A Ordinary Shares,NASDAQ
-FTHM,FTHM,Fathom Holdings Inc. - Common Stock,NASDAQ
 FTLF,FTLF,"FitLife Brands, Inc. - Common Stock",NASDAQ
 FTNT,FTNT,"Fortinet, Inc. - Common Stock",NASDAQ
 FTRE,FTRE,Fortrea Holdings Inc. - Common Stock,NASDAQ
@@ -2291,7 +2290,7 @@ OPHI,OPHI,OptiPhi Computing Ltd. - Ordinary Shares,NASDAQ
 OPI,OPI,Office Properties Income Trust - Common shares of beneficial interest,NASDAQ
 OPK,OPK,"Opko Health, Inc. - Common Stock",NASDAQ
 OPNW,OPNW,"OpenWorld, Inc. - Common Stock",NASDAQ
-OPRA,OPRA,Opera Limited - American Depositary Shares,NASDAQ
+OPRA,OPRA,Opera Limited - Ordinary Shares,NASDAQ
 OPRT,OPRT,Oportun Financial Corporation - common stock,NASDAQ
 OPRX,OPRX,OptimizeRx Corporation - Common Stock,NASDAQ
 OPTH,OPTH,Optimi Health Corp. - Common Shares,NASDAQ
@@ -3010,7 +3009,6 @@ TENX,TENX,"Tenax Therapeutics, Inc. - Common Stock",NASDAQ
 TER,TER,"Teradyne, Inc. - Common Stock",NASDAQ
 TFSL,TFSL,TFS Financial Corporation - Common Stock,NASDAQ
 TGHL,TGHL,The GrowHub Limited - Class A Ordinary Shares,NASDAQ
-TGL,TGL,Treasure Global Inc. - Common Stock,NASDAQ
 TGTX,TGTX,"TG Therapeutics, Inc. - Common Stock",NASDAQ
 TH,TH,Target Hospitality Corp. - Common Stock,NASDAQ
 THCH,THCH,TH International Limited - Ordinary shares,NASDAQ
@@ -3093,6 +3091,7 @@ TSAT,TSAT,Telesat Corporation - Class A Common Shares and Class B Variable Votin
 TSBK,TSBK,"Timberland Bancorp, Inc. - Common Stock",NASDAQ
 TSCO,TSCO,Tractor Supply Company - Common Stock,NASDAQ
 TSEM,TSEM,Tower Semiconductor Ltd. - Ordinary Shares,NASDAQ
+TSGB,TSGB,Treasure Global Inc. - Common Stock,NASDAQ
 TSHA,TSHA,"Taysha Gene Therapies, Inc. - Common Stock",NASDAQ
 TSLA,TSLA,"Tesla, Inc.  - Common Stock",NASDAQ
 TSSI,TSSI,"TSS, Inc. - Common Stock",NASDAQ
@@ -3492,7 +3491,6 @@ AGRO,AGRO,Adecoagro S.A. Common Shares,NYSE
 AGX,AGX,"Argan, Inc. Common Stock",NYSE
 AHR,AHR,"American Healthcare REIT, Inc. Common Stock",NYSE
 AHRT,AHRT,"AH Realty Trust, Inc. Common Stock",NYSE
-AHT,AHT,Ashford Hospitality Trust Inc Common Stock,NYSE
 AI,AI,"C3.ai, Inc. Class A Common Stock",NYSE
 AIB,AIB,AIB Data Centers Inc. Common Stock,AMEX
 AIG,AIG,"American International Group, Inc. New Common Stock",NYSE
@@ -4622,7 +4620,7 @@ JEF,JEF,Jefferies Financial Group Inc. Common Stock,NYSE
 JELD,JELD,"JELD-WEN Holding, Inc. Common Stock",NYSE
 JENA,JENA,Jena Acquisition Corporation II Class A Ordinary Shares,NYSE
 JFR,JFR,Nuveen Floating Rate Income Fund Common Stock,NYSE
-JGH,JGH,Nuveen Global High Income Fund Common Shares of Beneficial Interest,NYSE
+JGH,JGH,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest,NYSE
 JHI,JHI,John Hancock Investors Trust Common Stock,NYSE
 JHS,JHS,John Hancock Income Securities Trust Common Stock,NYSE
 JHX,JHX,James Hardie Industries plc. Ordinary Shares,NYSE
@@ -4913,12 +4911,11 @@ MXF,MXF,"Mexico Fund, Inc. (The) Common Stock",NYSE
 MYE,MYE,"Myers Industries, Inc. Common Stock",NYSE
 MYI,MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock",NYSE
 MYN,MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",NYSE
-MYND,MYND,"Mynd.ai, Inc. American Depositary Shares",AMEX
 MYO,MYO,Myomo Inc. Common Stock,AMEX
 MZYX,MZYX,MOZAYYX Acquisition Corp. Class A Ordinary Shares,NYSE
 NABL,NABL,"N-able, Inc. Common Stock",NYSE
 NAC,NAC,Nuveen California Quality Municipal Income Fund,NYSE
-NAD,NAD,Nuveen Quality Municipal Income Fund Common Stock,NYSE
+NAD,NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,NYSE
 NAK,NAK,"Northern Dynasty Minerals, Ltd. Common Stock",AMEX
 NAN,NAN,Nuveen New York Quality Municipal Income Fund Common Stock,NYSE
 NAT,NAT,Nordic American Tankers Limited Common Stock,NYSE
@@ -4937,7 +4934,7 @@ NCV,NCV,Virtus Convertible & Income Fund Common Shares of Beneficial Interest,NY
 NCZ,NCZ,Virtus Convertible & Income Fund II Common Shares of Beneficial Interest,NYSE
 NDMO,NDMO,Nuveen Dynamic Municipal Opportunities Fund Common Shares of Beneficial Interest,NYSE
 NE,NE,Noble Corporation plc A Ordinary Shares,NYSE
-NEA,NEA,Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01,NYSE
+NEA,NEA,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest,NYSE
 NEE,NEE,"NextEra Energy, Inc. Common Stock",NYSE
 NEM,NEM,Newmont Corporation,NYSE
 NET,NET,"Cloudflare, Inc. Class A Common Stock",NYSE
@@ -4972,7 +4969,7 @@ NMAI,NMAI,Nuveen Multi-Asset Income Fund Common Shares of Beneficial Interest,NY
 NMAX,NMAX,"Newsmax, Inc. Class B Common Stock",NYSE
 NMCO,NMCO,Nuveen Municipal Credit Opportunities Fund Common Shares,NYSE
 NMG,NMG,Nouveau Monde Graphite Inc. Common Shares,NYSE
-NMI,NMI,"Nuveen Municipal Income Fund, Inc. Common Stock",NYSE
+NMI,NMI,"Nuveen Municipal High Income Fund, Inc. Common Stock",NYSE
 NML,NML,Neuberger Energy Infrastructure and Income Fund Inc. Common Stock,AMEX
 NMR,NMR,Nomura Holdings Inc ADR American Depositary Shares,NYSE
 NMS,NMS,Nuveen Minnesota Quality Municipal Income Fund,NYSE
@@ -4992,7 +4989,7 @@ NOV,NOV,NOV Inc. Common Stock,NYSE
 NOW,NOW,"ServiceNow, Inc. Common Stock",NYSE
 NP,NP,Neptune Insurance Holdings Inc. Class A Common Stock,NYSE
 NPB,NPB,"Northpointe Bancshares, Inc. Common Stock",NYSE
-NPCT,NPCT,Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest,NYSE
+NPCT,NPCT,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,NYSE
 NPK,NPK,"National Presto Industries, Inc. Common Stock",NYSE
 NPKI,NPKI,NPK International Inc. Common Stock,NYSE
 NPO,NPO,Enpro Inc. Common Stock,NYSE
