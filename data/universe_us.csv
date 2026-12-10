@@ -268,7 +268,6 @@ ASMB,ASMB,"Assembly Biosciences, Inc. - Common Stock",NASDAQ
 ASML,ASML,ASML Holding N.V. - New York Registry Shares,NASDAQ
 ASND,ASND,Ascendis Pharma A/S - Ordinary Share,NASDAQ
 ASO,ASO,"Academy Sports and Outdoors, Inc. - Common Stock",NASDAQ
-ASPC,ASPC,A SPAC III Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 ASPE,ASPE,"Aspen Neuroscience, Inc. - Common Stock",NASDAQ
 ASPI,ASPI,ASP Isotopes Inc. - Common Stock,NASDAQ
 ASPS,ASPS,Altisource Portfolio Solutions S.A. - Common Stock,NASDAQ
@@ -406,6 +405,7 @@ BGL,BGL,Blue Gold Limited - Class A ordinary shares,NASDAQ
 BGLC,BGLC,BioNexus Gene Lab Corp - Common stock,NASDAQ
 BGM,BGM,BGM Group Ltd. - Class A Ordinary Shares,NASDAQ
 BGMS,BGMS,"Bio Green Med Solution, Inc. - Common Stock",NASDAQ
+BHAI,BHAI,BHAV Acquisition Corp II - Class A Ordinary Shares,NASDAQ
 BHAV,BHAV,BHAV Acquisition Corp - Class A Ordinary Shares,NASDAQ
 BHF,BHF,"Brighthouse Financial, Inc. - Common Stock",NASDAQ
 BHRB,BHRB,Burke & Herbert Financial Services Corp. - Common Stock,NASDAQ
@@ -436,7 +436,7 @@ BLKB,BLKB,"Blackbaud, Inc. - Common Stock",NASDAQ
 BLLN,BLLN,"BillionToOne, Inc. - Class A common stock",NASDAQ
 BLMN,BLMN,"Bloomin' Brands, Inc. - Common Stock",NASDAQ
 BLNE,BLNE,"Beeline Holdings, Inc. - Common Stock",NASDAQ
-BLNK,BLNK,Blink Charging Co. - Common Stock,NASDAQ
+BLNK,BLNK,Blink Energy Co. - Common Stock,NASDAQ
 BLRK,BLRK,Bluerock Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 BLRX,BLRX,BioLineRx Ltd. - American Depositary Shares,NASDAQ
 BLSM,BLSM,"BlossomHill Therapeutics, Inc. - Common Stock",NASDAQ
@@ -1637,7 +1637,6 @@ JACK,JACK,Jack In The Box Inc. - Common Stock,NASDAQ
 JAGX,JAGX,"Jaguar Health, Inc. - Common Stock",NASDAQ
 JAKK,JAKK,"JAKKS Pacific, Inc. - Common Stock",NASDAQ
 JANX,JANX,"Janux Therapeutics, Inc. - Common Stock",NASDAQ
-JATT,JATT,JATT II Acquisition Corp - Ordinary Shares,NASDAQ
 JAZZ,JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ
 JBHT,JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",NASDAQ
 JBIO,JBIO,"Jade Biosciences, Inc. - Common Stock",NASDAQ
@@ -1741,7 +1740,6 @@ KYMR,KYMR,"Kymera Therapeutics, Inc. - Common Stock",NASDAQ
 KYNB,KYNB,"Kyntra Bio, Inc. - Common Stock",NASDAQ
 KYTX,KYTX,"Kyverna Therapeutics, Inc. - Common Stock",NASDAQ
 KZIA,KZIA,Kazia Therapeutics Limited - American Depositary Shares,NASDAQ
-LAB,LAB,Standard BioTools Inc. - Common Stock,NASDAQ
 LABT,LABT,Lakewood-Amedex Biotherapeutics Inc. - Common Stock,NASDAQ
 LAES,LAES,SEALSQ Corp - Ordinary Shares,NASDAQ
 LAFA,LAFA,LaFayette Acquisition Corp. - Ordinary Share,NASDAQ
@@ -3034,6 +3032,7 @@ TLRY,TLRY,"Tilray Brands, Inc. - Common Stock",NASDAQ
 TLS,TLS,Telos Corporation - Common Stock,NASDAQ
 TLSA,TLSA,Tiziana Life Sciences Ltd - Common Shares,NASDAQ
 TLSI,TLSI,"TriSalus Life Sciences, Inc. - Common Stock",NASDAQ
+TLWR,TLWR,Talawar Tx Inc. - Common stock,NASDAQ
 TLX,TLX,Telix Pharmaceuticals Limited - American Depositary Shares,NASDAQ
 TMC,TMC,TMC the metals company Inc. - Common Stock,NASDAQ
 TMCI,TMCI,"Treace Medical Concepts, Inc. - Common Stock",NASDAQ
@@ -3068,6 +3067,7 @@ TRGS,TRGS,TRG Latin America Acquisitions Corp. - Class A Ordinary Shares,NASDAQ
 TRI,TRI,Thomson Reuters Corp - Common Shares,NASDAQ
 TRIB,TRIB,Trinity Biotech plc - American Depositary Shares,NASDAQ
 TRIP,TRIP,"TripAdvisor, Inc. - Common Stock",NASDAQ
+TRLN,TRLN,"Treeline Biosciences, Inc.  - Common Stock",NASDAQ
 TRMB,TRMB,Trimble Inc. - Common Stock,NASDAQ
 TRMD,TRMD,TORM plc - Class A Common Stock,NASDAQ
 TRMK,TRMK,Trustmark Corporation - Common Stock,NASDAQ
