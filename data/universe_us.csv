@@ -140,7 +140,6 @@ ALGN,ALGN,"Align Technology, Inc. - Common Stock",NASDAQ
 ALGS,ALGS,"Aligos Therapeutics, Inc. - Common stock",NASDAQ
 ALGT,ALGT,Allegiant Travel Company - Common Stock,NASDAQ
 ALHC,ALHC,"Alignment Healthcare, Inc. - Common Stock",NASDAQ
-ALIS,ALIS,Calisa Acquisition Corp - Ordinary shares,NASDAQ
 ALKS,ALKS,Alkermes plc - Ordinary Shares,NASDAQ
 ALKT,ALKT,"Alkami Technology, Inc. - Common Stock",NASDAQ
 ALLO,ALLO,"Allogene Therapeutics, Inc. - Common Stock",NASDAQ
@@ -206,6 +205,7 @@ ANPA,ANPA,Rich Sparkle Holdings Limited - Ordinary Shares,NASDAQ
 ANT,ANT,"Anthropic, PBC - Class A Common Stock",NASDAQ
 ANTA,ANTA,Antalpha Platform Holding Company - Class A Ordinary Shares,NASDAQ
 ANTX,ANTX,"AN2 Therapeutics, Inc. - Common Stock",NASDAQ
+AOMC,AOMC,American Ocean Minerals Corporation - Common Stock,NASDAQ
 AOSL,AOSL,Alpha and Omega Semiconductor Limited - Common Shares,NASDAQ
 AOUT,AOUT,"American Outdoor Brands, Inc. - Common Stock",NASDAQ
 APA,APA,APA Corporation - Common Stock,NASDAQ
@@ -1366,6 +1366,7 @@ GUAC,GUAC,Berto Acquisition Corp. II - Ordinary Shares,NASDAQ
 GUER,GUER,"Guerrilla RF, Inc. - Common Stock",NASDAQ
 GURE,GURE,"Gulf Resources, Inc. - Common Stock",NASDAQ
 GUTS,GUTS,"Fractyl Health, Inc. - Common Stock",NASDAQ
+GVAI,GVAI,Goodvision AI Holding Limited - Class A Ordinary shares,NASDAQ
 GVH,GVH,Globavend Holdings Limited - Ord Shares,NASDAQ
 GWAV,GWAV,"Greenwave Technology Solutions, Inc. - Common Stock",NASDAQ
 GWRS,GWRS,"Global Water Resources, Inc. - common stock",NASDAQ
@@ -1579,7 +1580,6 @@ INTR,INTR,Inter & Co. Inc. - Class A Common Shares,NASDAQ
 INTS,INTS,"Intensity Therapeutics, Inc. - Common Stock",NASDAQ
 INTU,INTU,Intuit Inc. - Common Stock,NASDAQ
 INTZ,INTZ,Intrusion Inc. - Common Stock,NASDAQ
-INV,INV,"Innventure, Inc. - Common Stock",NASDAQ
 INVA,INVA,"Innoviva, Inc. - Common Stock",NASDAQ
 INVE,INVE,"INVE Technologies, Inc. - Common Stock",NASDAQ
 INVZ,INVZ,Innoviz Technologies Ltd. - Ordinary shares,NASDAQ
@@ -2060,6 +2060,7 @@ MYX,MYX,Maywood Acquisition Corp. 2 - Class A Ordinary Share,NASDAQ
 MZTI,MZTI,The Marzetti Company - Common Stock,NASDAQ
 NA,NA,Nano Labs Ltd - Class A Ordinary Shares,NASDAQ
 NAAS,NAAS,NaaS Technology Inc. - American Depositary Shares,NASDAQ
+NACB,NACB,"National Capital Bancorp, Inc. - Common Stock",NASDAQ
 NAGE,NAGE,"Niagen Bioscience, Inc. - Common Stock",NASDAQ
 NAII,NAII,"Natural Alternatives International, Inc. - Common Stock",NASDAQ
 NAKA,NAKA,Nakamoto Inc. - Common Stock,NASDAQ
@@ -2261,7 +2262,6 @@ OMAB,OMAB,Grupo Aeroportuario del Centro Norte S.A.B. de C.V. - American Deposit
 OMCL,OMCL,"Omnicell, Inc. - Common Stock",NASDAQ
 OMDA,OMDA,"Omada Health, Inc. - Common Stock",NASDAQ
 OMER,OMER,Omeros Corporation - Common Stock,NASDAQ
-OMEX,OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",NASDAQ
 OMSE,OMSE,OMS Energy Technologies Inc. - Ordinary Shares,NASDAQ
 OMSW,OMSW,Ohmyswift Limited - Class A Ordinary Shares,NASDAQ
 ON,ON,ON Semiconductor Corporation - Common Stock,NASDAQ
@@ -2593,7 +2593,6 @@ REAX,REAX,Real REMAX Group Inc. - Common Stock,NASDAQ
 REBN,REBN,"Reborn Coffee, Inc. - Common Stock",NASDAQ
 RECT,RECT,Rectitude Holdings Ltd - Ordinary Shares,NASDAQ
 REFI,REFI,"Chicago Atlantic Real Estate Finance, Inc. - Common Stock",NASDAQ
-REFR,REFR,Research Frontiers Incorporated - Common Stock,NASDAQ
 REG,REG,Regency Centers Corporation - Common Stock,NASDAQ
 REGN,REGN,"Regeneron Pharmaceuticals, Inc. - Common Stock",NASDAQ
 REKR,REKR,"Rekor Systems, Inc. - Common Stock",NASDAQ
@@ -2661,7 +2660,6 @@ ROST,ROST,"Ross Stores, Inc. - Common Stock",NASDAQ
 RPAY,RPAY,Repay Holdings Corporation - Class A Common Stock,NASDAQ
 RPD,RPD,"Rapid7, Inc. - Common Stock",NASDAQ
 RPGL,RPGL,Republic Power Group Limited - Class A Ordinary Shares,NASDAQ
-RPID,RPID,"Rapid Micro Biosystems, Inc. - Class A Common Stock",NASDAQ
 RPRX,RPRX,Royalty Pharma plc - Class A Ordinary Shares,NASDAQ
 RR,RR,Richtech Robotics Inc. - Class B Common Stock,NASDAQ
 RRBI,RRBI,"Red River Bancshares, Inc. - Common Stock",NASDAQ
@@ -2686,7 +2684,7 @@ RXRX,RXRX,"Recursion Pharmaceuticals, Inc. - Class A Common Stock",NASDAQ
 RXST,RXST,"RxSight, Inc. - Common Stock",NASDAQ
 RXT,RXT,"Rackspace Technology, Inc. - Common Stock",NASDAQ
 RYAAY,RYAAY,"Ryanair Holdings plc - American Depositary Shares, each representing five Ordinary Shares",NASDAQ
-RYET,RYET,Ruanyun Edai Technology Inc. - Ordinary shares,NASDAQ
+RYET,RYET,Ruanyun Edai Technology Inc. - Class A Ordinary Shares,NASDAQ
 RYM,RYM,"RYTHM, Inc. - Common Stock",NASDAQ
 RYOJ,RYOJ,"rYojbaba Co., Ltd. - Common Shares",NASDAQ
 RYTM,RYTM,"Rhythm Pharmaceuticals, Inc. - Common Stock",NASDAQ
@@ -3004,7 +3002,6 @@ TENB,TENB,"Tenable Holdings, Inc. - Common Stock",NASDAQ
 TENX,TENX,"Tenax Therapeutics, Inc. - Common Stock",NASDAQ
 TER,TER,"Teradyne, Inc. - Common Stock",NASDAQ
 TFSL,TFSL,TFS Financial Corporation - Common Stock,NASDAQ
-TGHL,TGHL,The GrowHub Limited - Class A Ordinary Shares,NASDAQ
 TGTX,TGTX,"TG Therapeutics, Inc. - Common Stock",NASDAQ
 TH,TH,Target Hospitality Corp. - Common Stock,NASDAQ
 THCH,THCH,TH International Limited - Ordinary shares,NASDAQ
@@ -3796,7 +3793,6 @@ BUDA,BUDA,"Buda Juice, Inc. Common Stock",AMEX
 BUI,BUI,"BlackRock Utility, Infrastructure & Power Opportunities Trust",NYSE
 BUR,BUR,Burford Capital Limited Ordinary Shares,NYSE
 BURL,BURL,"Burlington Stores, Inc. Common Stock",NYSE
-BURU,BURU,"Nuburu, Inc. Common Stock",AMEX
 BV,BV,"BrightView Holdings, Inc. Common Stock",NYSE
 BVN,BVN,Buenaventura Mining Company Inc.,NYSE
 BW,BW,"Babcock & Wilcox Enterprises, Inc. Common Stock",NYSE
