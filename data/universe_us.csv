@@ -10,6 +10,7 @@ AAON,AAON,"AAON, Inc. - Common Stock",NASDAQ
 AAPG,AAPG,Ascentage Pharma Group International - American Depository Shares,NASDAQ
 AAPL,AAPL,Apple Inc. - Common Stock,NASDAQ
 AARD,AARD,"Aardvark Therapeutics, Inc. - Common Stock",NASDAQ
+AASE,AASE,Agassi Sports Entertainment Corp. - Common stock,NASDAQ
 ABAT,ABAT,American Battery Technology Company - Common Stock,NASDAQ
 ABCL,ABCL,AbCellera Biologics Inc. - Common Shares,NASDAQ
 ABEO,ABEO,Abeona Therapeutics Inc. - Common Stock,NASDAQ
@@ -327,6 +328,7 @@ AVNW,AVNW,"Aviat Networks, Inc. - Common Stock",NASDAQ
 AVO,AVO,"Mission Produce, Inc. - Common Stock",NASDAQ
 AVPT,AVPT,"AvePoint, Inc. - Class A Common Stock",NASDAQ
 AVR,AVR,Anteris Technologies Global Corp. - Common Stock,NASDAQ
+AVRX,AVRX,"Avere Therapeutics, Inc. - Common Stock",NASDAQ
 AVT,AVT,"Avnet, Inc. - Common Stock",NASDAQ
 AVTX,AVTX,"Avalo Therapeutics, Inc. - Common Stock",NASDAQ
 AVX,AVX,Avax One Technology Ltd. - Common Shares,NASDAQ
@@ -919,7 +921,6 @@ DRDB,DRDB,Roman DBDR Acquisition Corp. II - Ordinary shares,NASDAQ
 DRH,DRH,Diamondrock Hospitality Company - Common Stock,NASDAQ
 DRIO,DRIO,DarioHealth Corp. - Common Stock,NASDAQ
 DRK,DRK,DarkHorse Technologies Inc. - Common Shares,NASDAQ
-DRMA,DRMA,"Dermata Therapeutics, Inc. - Common Stock",NASDAQ
 DRS,DRS,"Leonardo DRS, Inc. - Common Stock",NASDAQ
 DRTS,DRTS,Alpha Tau Medical Ltd. - Ordinary Shares,NASDAQ
 DRUG,DRUG,Bright Minds Biosciences Inc. - common stock,NASDAQ
@@ -1088,6 +1089,7 @@ FBIO,FBIO,"Fortress Biotech, Inc. - Common Stock",NASDAQ
 FBIZ,FBIZ,"First Business Financial Services, Inc. - Common Stock",NASDAQ
 FBLA,FBLA,"FB Bancorp, Inc. - Common Stock",NASDAQ
 FBLG,FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ
+FBLL,FBLL,Football Manager SPAC Inc. - Class A ordinary shares,NASDAQ
 FBNC,FBNC,First Bancorp - Common Stock,NASDAQ
 FBYD,FBYD,"Falcon's Beyond Global, Inc. - Class A Common Stock",NASDAQ
 FCAP,FCAP,"First Capital, Inc. - Common Stock",NASDAQ
@@ -1161,6 +1163,7 @@ FMAO,FMAO,"Farmers & Merchants Bancorp, Inc. - Common Stock",NASDAQ
 FMBH,FMBH,"First Mid Bancshares, Inc. - Common Stock",NASDAQ
 FMFC,FMFC,Kandal M Venture Limited - Class A ordinary Shares,NASDAQ
 FMNB,FMNB,Farmers National Banc Corp. - Common Stock,NASDAQ
+FMND,FMND,Formind Group Inc. - Class A Ordinary Shares,NASDAQ
 FMST,FMST,Foremost Clean Energy Ltd. - Common Shares,NASDAQ
 FNKO,FNKO,"Funko, Inc. - Class A Common Stock",NASDAQ
 FNLC,FNLC,"First Bancorp, Inc (ME) - Common Stock",NASDAQ
@@ -1215,7 +1218,6 @@ FTLF,FTLF,"FitLife Brands, Inc. - Common Stock",NASDAQ
 FTNT,FTNT,"Fortinet, Inc. - Common Stock",NASDAQ
 FTRE,FTRE,Fortrea Holdings Inc. - Common Stock,NASDAQ
 FUFU,FUFU,BitFuFu Inc. - Class A Ordinary Shares,NASDAQ
-FULC,FULC,"Fulcrum Therapeutics, Inc. - Common Stock",NASDAQ
 FULT,FULT,Fulton Financial Corporation - Common Stock,NASDAQ
 FUNC,FUNC,First United Corporation - Common Stock,NASDAQ
 FUND,FUND,"Sprott Focus Trust, Inc. - Closed End Fund",NASDAQ
@@ -2212,7 +2214,6 @@ NXPI,NXPI,NXP Semiconductors N.V. - Common Stock,NASDAQ
 NXPL,NXPL,NextPlat Corp - Common Stock,NASDAQ
 NXST,NXST,"Nexstar Media Group, Inc. - Common Stock",NASDAQ
 NXT,NXT,Nextpower Inc. - Common Stock,NASDAQ
-NXTC,NXTC,"NextCure, Inc. - Common Stock",NASDAQ
 NXTS,NXTS,Nexentis Technologies Inc. - Common Stock,NASDAQ
 NXTT,NXTT,Next Technology Holding Inc. - Ordinary Shares,NASDAQ
 NYAX,NYAX,Nayax Ltd. - Ordinary Shares,NASDAQ
@@ -2684,7 +2685,6 @@ RXRX,RXRX,"Recursion Pharmaceuticals, Inc. - Class A Common Stock",NASDAQ
 RXST,RXST,"RxSight, Inc. - Common Stock",NASDAQ
 RXT,RXT,"Rackspace Technology, Inc. - Common Stock",NASDAQ
 RYAAY,RYAAY,"Ryanair Holdings plc - American Depositary Shares, each representing five Ordinary Shares",NASDAQ
-RYET,RYET,Ruanyun Edai Technology Inc. - Class A Ordinary Shares,NASDAQ
 RYM,RYM,"RYTHM, Inc. - Common Stock",NASDAQ
 RYOJ,RYOJ,"rYojbaba Co., Ltd. - Common Shares",NASDAQ
 RYTM,RYTM,"Rhythm Pharmaceuticals, Inc. - Common Stock",NASDAQ
@@ -2821,6 +2821,7 @@ SLNH,SLNH,"Soluna Holdings, Inc. - Common Stock",NASDAQ
 SLRC,SLRC,SLR Investment Corp. - Closed End Fund,NASDAQ
 SLS,SLS,"SELLAS Life Sciences Group, Inc.  - Common Stock",NASDAQ
 SLSN,SLSN,"Solesence, Inc. - Common stock",NASDAQ
+SLTE,SLTE,"Slate Medicines, Inc. - Common Stock",NASDAQ
 SLXN,SLXN,Silexion Therapeutics Corp - Ordinary Shares,NASDAQ
 SMBC,SMBC,"Southern Missouri Bancorp, Inc. - Common Stock",NASDAQ
 SMCI,SMCI,"Super Micro Computer, Inc. - Common Stock",NASDAQ
@@ -4600,7 +4601,6 @@ IVT,IVT,InvenTrust Properties Corp. Common Stock,NYSE
 IVZ,IVZ,Invesco Ltd Common Stock,NYSE
 IX,IX,ORIX Corporation American Depositary Shares,NYSE
 J,J,Jacobs Solutions Inc. Common Stock,NYSE
-JACS,JACS,Jackson Acquisition Company II Class A Ordinary Shares,NYSE
 JAGU,JAGU,Jaguar Uranium Corp. Class A Common Shares,AMEX
 JAN,JAN,"Janus Living, Inc. Class A-1 Common Stock",NYSE
 JBGS,JBGS,JBG SMITH Properties Common Shares,NYSE
@@ -5051,7 +5051,6 @@ OGC,OGC,OceanaGold Corporation Common Shares,NYSE
 OGE,OGE,OGE Energy Corp Common Stock,NYSE
 OGEN,OGEN,Oragenics Inc. Common Stock,AMEX
 OGG,OGG,Osisko Gold Group Inc. Common Shares,NYSE
-OGN,OGN,Organon & Co. Common Stock,NYSE
 OGS,OGS,"ONE Gas, Inc. Common Stock",NYSE
 OHI,OHI,"Omega Healthcare Investors, Inc. Common Stock",NYSE
 OI,OI,"O-I Glass, Inc. Common Stock",NYSE
@@ -5479,7 +5478,6 @@ STAG,STAG,"Stag Industrial, Inc. Common Stock",NYSE
 STC,STC,Stewart Information Services Corporation Common Stock,NYSE
 STDN,STDN,"Standard Nuclear, Inc. Class A Common Stock",NYSE
 STE,STE,STERIS plc (Ireland) Ordinary Shares,NYSE
-STEM,STEM,"Stem, Inc. Class A Common Stock",NYSE
 STEW,STEW,"SRH Total Return Fund, Inc. Common Stock",NYSE
 STG,STG,"Sunlands Technology Group American Depositary Shares, representing Class A ordinary shares",NYSE
 STK,STK,Columbia Seligman Premium Technology Growth Fund Inc,NYSE
