@@ -343,7 +343,6 @@ AXON,AXON,"Axon Enterprise, Inc. - Common Stock",NASDAQ
 AXSM,AXSM,"Axsome Therapeutics, Inc. - Common Stock",NASDAQ
 AXTI,AXTI,AXT Inc - Common Stock,NASDAQ
 AYA,AYA,Aya Gold & Silver Inc. - Common Shares,NASDAQ
-AYTU,AYTU,"Aytu BioPharma, Inc.  - Common Stock",NASDAQ
 AZ,AZ,A2Z Cust2Mate Solutions Corp. - Common Shares,NASDAQ
 AZI,AZI,Autozi Internet Technology (Global) Ltd. - Class A Ordinary Shares,NASDAQ
 AZIO,AZIO,"Azio AI Holdings, Inc. - Common stock",NASDAQ
@@ -1120,6 +1119,7 @@ FFAI,FFAI,Faraday Future Intelligent Electric Inc. - Class A Common Stock,NASDAQ
 FFBC,FFBC,First Financial Bancorp. - Common Stock,NASDAQ
 FFIN,FFIN,"First Financial Bankshares, Inc. - Common Stock",NASDAQ
 FFIV,FFIV,"F5, Inc. - Common Stock",NASDAQ
+FFM,FFM,Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares,NASDAQ
 FFR,FFR,FF EAI Robotics Ecosystem Inc. - Common Stock,NASDAQ
 FFTT,FFTT,Masonglory Limited - Class A Ordinary Shares,NASDAQ
 FGBI,FGBI,"First Guaranty Bancshares, Inc. - Common Stock",NASDAQ
@@ -1607,7 +1607,6 @@ IQ,IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ
 IQMX,IQMX,IQM Quantum Computers Oyj - American Depositary Shares,NASDAQ
 IQST,IQST,iQSTEL Inc. - Common Stock,NASDAQ
 IRD,IRD,"Opus Genetics, Inc. - Common Stock",NASDAQ
-IRDM,IRDM,Iridium Communications Inc - Common Stock,NASDAQ
 IREN,IREN,IREN Limited - Ordinary Shares,NASDAQ
 IRHO,IRHO,Iron Horse Acquisitions II Corp. - Common Stock,NASDAQ
 IRIX,IRIX,IRIDEX Corporation - Common Stock,NASDAQ
@@ -1649,7 +1648,7 @@ JCSE,JCSE,JE Cleantech Holdings Limited - Ordinary Shares,NASDAQ
 JCTC,JCTC,Jewett-Cameron Trading Company - Common Shares,NASDAQ
 JD,JD,"JD.com, Inc. - American Depositary Shares",NASDAQ
 JDZG,JDZG,JIADE LIMITED - Class A Ordinary Shares,NASDAQ
-JEM,JEM,707 Cayman Holdings Limited - Ordinary Shares,NASDAQ
+JEM,JEM,707 Cayman Holdings Limited - Class A Ordinary Shares,NASDAQ
 JF,JF,J and Friends Holdings Limited - American Depositary Shares,NASDAQ
 JFIN,JFIN,Jiayin Group Inc. - American Depositary Shares,NASDAQ
 JFU,JFU,9F Inc. - American Depositary Shares,NASDAQ
@@ -3064,7 +3063,6 @@ TREE,TREE,"LendingTree, Inc. - Common Stock",NASDAQ
 TREO,TREO,Tactical Resources Corp. - Common Shares,NASDAQ
 TRGS,TRGS,TRG Latin America Acquisitions Corp. - Class A Ordinary Shares,NASDAQ
 TRI,TRI,Thomson Reuters Corp - Common Shares,NASDAQ
-TRIB,TRIB,Trinity Biotech plc - American Depositary Shares,NASDAQ
 TRIP,TRIP,"TripAdvisor, Inc. - Common Stock",NASDAQ
 TRLN,TRLN,"Treeline Biosciences, Inc.  - Common Stock",NASDAQ
 TRMB,TRMB,Trimble Inc. - Common Stock,NASDAQ
@@ -3771,7 +3769,7 @@ BRK-B,BRK-B,Berkshire Hathaway Inc. New Common Stock,NYSE
 BRN,BRN,"Barnwell Industries, Inc. Common Stock",AMEX
 BRO,BRO,"Brown & Brown, Inc. Common Stock",NYSE
 BROS,BROS,Dutch Bros Inc. Class A Common Stock,NYSE
-BRSL,BRSL,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",NYSE
+BRSL,BRSL,Brightstar Lottery PLC,NYSE
 BRSP,BRSP,"BrightSpire Capital, Inc. Class A Common Stock",NYSE
 BRT,BRT,BRT Apartments Corp. (MD) Common Stock,NYSE
 BRW,BRW,Saba Capital Income & Opportunities Fund SBI,NYSE
