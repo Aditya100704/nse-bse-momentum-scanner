@@ -465,7 +465,7 @@ BNTX,BNTX,BioNTech SE - American Depositary Shares,NASDAQ
 BODI,BODI,"The Beachbody Company, Inc. - Class A Common Stock",NASDAQ
 BOF,BOF,BranchOut Food Inc. - Common Stock,NASDAQ
 BOKF,BOKF,BOK Financial Corporation - Common Stock,NASDAQ
-BOLD,BOLD,"Boundless Bio, Inc. - Common Stock",NASDAQ
+BOLD,BOLD,"Serapha Bio, Inc. - Common Stock",NASDAQ
 BOLT,BOLT,"Bolt Biotherapeutics, Inc. - Common Stock",NASDAQ
 BON,BON,Bon Natural Life Limited - Class A Ordinary Shares,NASDAQ
 BOOM,BOOM,DMC Global Inc. - Common Stock,NASDAQ
@@ -1751,7 +1751,6 @@ LASE,LASE,LASE Corp. - Common Stock,NASDAQ
 LASR,LASR,"nLIGHT, Inc. - Common Stock",NASDAQ
 LATA,LATA,Galata Acquisition Corp. II - Class A Ordinary Shares,NASDAQ
 LAUR,LAUR,"Laureate Education, Inc. - Common Stock",NASDAQ
-LAWR,LAWR,"Robot Consulting Co., Ltd. - ADS",NASDAQ
 LBGJ,LBGJ,Li Bang International Corporation Inc. - Class A Ordinary Shares,NASDAQ
 LBRX,LBRX,LB Pharmaceuticals Inc - Common Stock,NASDAQ
 LBTYA,LBTYA,Liberty Global Ltd. - Class A Common Shares,NASDAQ
@@ -1846,7 +1845,6 @@ LPTH,LPTH,"LightPath Technologies, Inc. - Class A Common Stock",NASDAQ
 LQDA,LQDA,Liquidia Corporation - Common Stock,NASDAQ
 LQDT,LQDT,"Liquidity Services, Inc. - Common Stock",NASDAQ
 LRCX,LRCX,Lam Research Corporation - Common Stock,NASDAQ
-LRE,LRE,"Lead Real Estate Co., Ltd - American Depositary Shares",NASDAQ
 LRMR,LRMR,"Larimar Therapeutics, Inc. - Common Stock",NASDAQ
 LSAK,LSAK,"Lesaka Technologies, Inc. - Common Stock",NASDAQ
 LSBK,LSBK,"Lake Shore Bancorp, Inc. - Common Stock",NASDAQ
@@ -1967,7 +1965,6 @@ MKDW,MKDW,MKDWELL Tech Inc. - Ordinary Shares,NASDAQ
 MKLY,MKLY,McKinley Acquisition Corporation - Class A Ordinary Shares,NASDAQ
 MKSI,MKSI,MKS Inc. - Common Stock,NASDAQ
 MKTW,MKTW,"MarketWise, Inc. - Class A Common Stock",NASDAQ
-MKTX,MKTX,"MarketAxess Holdings, Inc. - Common Stock",NASDAQ
 MKZR,MKZR,"MacKenzie Realty Capital, Inc. - Common Stock",NASDAQ
 MLAA,MLAA,Mountain Lake Acquisition Corp. II - Class A Ordinary Shares,NASDAQ
 MLAB,MLAB,"Mesa Laboratories, Inc. - Common Stock",NASDAQ
@@ -2125,7 +2122,7 @@ NICM,NICM,Nicola Mining Inc. - American Depositary Shares,NASDAQ
 NIKI,NIKI,"Niki BioSolutions, Inc. - Common Stock",NASDAQ
 NIPG,NIPG,NIP Group Inc. - American Depositary Shares,NASDAQ
 NIU,NIU,Niu Technologies - American Depositary Shares,NASDAQ
-NIVF,NIVF,NewGenIvf Group Limited - Class A Ordinary Shares,NASDAQ
+NIVF,NIVF,NewGen Global Limited - Class A Ordinary Shares,NASDAQ
 NIXX,NIXX,"Nixxy, Inc. - Common Stock",NASDAQ
 NKLR,NKLR,Terra Innovatum Global N.V. - Ordinary shares,NASDAQ
 NKSH,NKSH,"National Bankshares, Inc. - Common Stock",NASDAQ
@@ -3867,7 +3864,6 @@ CHD,CHD,"Church & Dwight Company, Inc. Common Stock",NYSE
 CHE,CHE,Chemed Corp,NYSE
 CHGG,CHGG,"Chegg, Inc. Common Stock",NYSE
 CHH,CHH,"Choice Hotels International, Inc. Common Stock",NYSE
-CHMI,CHMI,Cherry Hill Mortgage Investment Corporation Common Stock,NYSE
 CHOW,CHOW,ChowChow Cloud International Holdings Limited Ordinary Shares,AMEX
 CHPT,CHPT,"ChargePoint Holdings, Inc. Common Stock",NYSE
 CHT,CHT,"Chunghwa Telecom Co., Ltd.",NYSE
@@ -5008,6 +5004,7 @@ NTH,NTH,"Nth Cycle Holdings, Inc. Common Stock",NYSE
 NTIP,NTIP,"Network-1 Technologies, Inc. Common Stock",AMEX
 NTR,NTR,Nutrien Ltd. Common Shares,NYSE
 NTST,NTST,NetSTREIT Corp. Common Stock,NYSE
+NTZ,NTZ,Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares),NYSE
 NU,NU,Nu Holdings Ltd. Class A Ordinary Shares,NYSE
 NUE,NUE,Nucor Corporation Common Stock,NYSE
 NUS,NUS,"Nu Skin Enterprises, Inc. Common Stock",NYSE
@@ -5465,7 +5462,7 @@ SRFM,SRFM,Surf Air Mobility Inc. Common Stock,NYSE
 SRG,SRG,Seritage Growth Properties Class A Common Stock,NYSE
 SRI,SRI,"Stoneridge, Inc. Common Stock",NYSE
 SRL,SRL,Scully Royalty Ltd.,NYSE
-SRV,SRV,NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest,NYSE
+SRV,SRV,NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest,NYSE
 SRXH,SRXH,SRX Global Inc. Common Stock,AMEX
 SSB,SSB,SouthState Bank Corporation Common Stock,NYSE
 SSD,SSD,"Simpson Manufacturing Company, Inc. Common Stock",NYSE
