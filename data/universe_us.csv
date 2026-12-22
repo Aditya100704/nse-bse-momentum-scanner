@@ -11,6 +11,7 @@ AAPG,AAPG,Ascentage Pharma Group International - American Depository Shares,NASD
 AAPL,AAPL,Apple Inc. - Common Stock,NASDAQ
 AARD,AARD,"Aardvark Therapeutics, Inc. - Common Stock",NASDAQ
 AASE,AASE,Agassi Sports Entertainment Corp. - Common stock,NASDAQ
+AATD,AATD,"Serapha Bio, Inc. - Common Stock",NASDAQ
 ABAT,ABAT,American Battery Technology Company - Common Stock,NASDAQ
 ABCL,ABCL,AbCellera Biologics Inc. - Common Shares,NASDAQ
 ABEO,ABEO,Abeona Therapeutics Inc. - Common Stock,NASDAQ
@@ -465,7 +466,6 @@ BNTX,BNTX,BioNTech SE - American Depositary Shares,NASDAQ
 BODI,BODI,"The Beachbody Company, Inc. - Class A Common Stock",NASDAQ
 BOF,BOF,BranchOut Food Inc. - Common Stock,NASDAQ
 BOKF,BOKF,BOK Financial Corporation - Common Stock,NASDAQ
-BOLD,BOLD,"Serapha Bio, Inc. - Common Stock",NASDAQ
 BOLT,BOLT,"Bolt Biotherapeutics, Inc. - Common Stock",NASDAQ
 BON,BON,Bon Natural Life Limited - Class A Ordinary Shares,NASDAQ
 BOOM,BOOM,DMC Global Inc. - Common Stock,NASDAQ
@@ -772,7 +772,6 @@ CRE,CRE,Cre8 Enterprise Limited - Class A Ordinary Shares,NASDAQ
 CRESY,CRESY,"Cresud S.A.C.I.F. y A. - American Depositary Shares, each representing ten shares of Common Stock",NASDAQ
 CREX,CREX,"Creative Realities, Inc. - Common Stock",NASDAQ
 CRGO,CRGO,Freightos Limited - Ordinary shares,NASDAQ
-CRIS,CRIS,"Curis, Inc. - Common Stock",NASDAQ
 CRMD,CRMD,CorMedix Inc. - Common Stock,NASDAQ
 CRML,CRML,Critical Metals Corp. - Ordinary Shares,NASDAQ
 CRMN,CRMN,Skyline Builders Group Holding Limited - Class A Ordinary Shares,NASDAQ
@@ -1005,6 +1004,7 @@ EML,EML,Eastern Company (The) - Common Stock,NASDAQ
 EMPD,EMPD,Empery Digital Inc. - Common stock,NASDAQ
 ENGN,ENGN,enGene Therapeutics Inc. - Common Stock,NASDAQ
 ENGS,ENGS,Energys Group Limited - Ordinary Shares,NASDAQ
+ENGY,ENGY,"Expion Energy, Inc. - Common Stock",NASDAQ
 ENLT,ENLT,Enlight Renewable Energy Ltd. - Ordinary Shares,NASDAQ
 ENLV,ENLV,Enlivex Ltd. - Ordinary Shares,NASDAQ
 ENPH,ENPH,"Enphase Energy, Inc. - Common Stock",NASDAQ
@@ -3356,7 +3356,6 @@ XNET,XNET,Xunlei Limited - American Depositary Shares,NASDAQ
 XOS,XOS,"Xos, Inc. - Common Stock",NASDAQ
 XP,XP,XP Inc. - Class A Common Stock,NASDAQ
 XPEL,XPEL,"XPEL, Inc. - Common Stock",NASDAQ
-XPON,XPON,"Expion Energy, Inc. - Common Stock",NASDAQ
 XRAY,XRAY,DENTSPLY SIRONA Inc. - Common Stock,NASDAQ
 XRPN,XRPN,Evernorth Holdings Inc. - Class A Ordinary Shares,NASDAQ
 XRTX,XRTX,XORTX Therapeutics Inc. - Common Shares,NASDAQ
