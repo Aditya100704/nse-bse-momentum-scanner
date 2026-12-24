@@ -372,7 +372,6 @@ BBTX,BBTX,"Bambusa Therapeutics, Inc. - Common stock",NASDAQ
 BCAL,BCAL,California BanCorp - Common Stock,NASDAQ
 BCAX,BCAX,Bicara Therapeutics Inc. - Common Stock,NASDAQ
 BCBP,BCBP,"BCB Bancorp, Inc. (NJ) - Common Stock",NASDAQ
-BCCQ,BCCQ,Bleichroeder Acquisition Corp. III - Class A Ordinary Shares,NASDAQ
 BCDA,BCDA,"BioCardia, Inc. - Common Stock",NASDAQ
 BCG,BCG,"Binah Capital Group, Inc. - Common Stock",NASDAQ
 BCIC,BCIC,BCP Investment Corporation - Closed End Fund,NASDAQ
@@ -476,7 +475,6 @@ BOXL,BOXL,Boxlight Corporation - Class A Common Stock,NASDAQ
 BPAC,BPAC,Blueport Acquisition Ltd - Class A Ordinary Shares,NASDAQ
 BPOP,BPOP,"Popular, Inc. - Common Stock",NASDAQ
 BPRN,BPRN,"Princeton Bancorp, Inc. - Common Stock",NASDAQ
-BRAG,BRAG,Bragg Gaming Group Inc. - Common Shares,NASDAQ
 BRAI,BRAI,Braiin Limited - Common Stock,NASDAQ
 BRBI,BRBI,BRBI BR Partners S.A. - ADSs,NASDAQ
 BRCB,BRCB,"Black Rock Coffee Bar, Inc. - Class A Common Stock",NASDAQ
@@ -1602,6 +1600,7 @@ IPVV,IPVV,"InterPrivate Investment Partners V, Inc. - Class A Ordinary Shares",N
 IPW,IPW,iPower Inc. - Common Stock,NASDAQ
 IPWR,IPWR,Ideal Power Inc. - Common Stock,NASDAQ
 IPX,IPX,IperionX Limited - American Depositary Share,NASDAQ
+IPXX,IPXX,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,NASDAQ
 IQ,IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ
 IQMX,IQMX,IQM Quantum Computers Oyj - American Depositary Shares,NASDAQ
 IQST,IQST,iQSTEL Inc. - Common Stock,NASDAQ
@@ -2216,6 +2215,7 @@ NYAX,NYAX,Nayax Ltd. - Ordinary Shares,NASDAQ
 NYXH,NYXH,Nyxoah SA - Ordinary Shares,NASDAQ
 OABI,OABI,"OmniAb, Inc. - Common Stock",NASDAQ
 OACC,OACC,Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share,NASDAQ
+OAKH,OAKH,Oak Hill Bio Inc. - Common Stock,NASDAQ
 OBA,OBA,Oxley Bridge Acquisition Limited - Class A Ordinary Shares,NASDAQ
 OBAI,OBAI,"Our Bond, Inc. - Common Stock",NASDAQ
 OBIO,OBIO,"Orchestra BioMed Holdings, Inc. - Ordinary Shares",NASDAQ
@@ -2547,7 +2547,6 @@ QUMS,QUMS,Quantumsphere Acquisition Corp. - Ordinary Shares,NASDAQ
 QURE,QURE,uniQure N.V. - Ordinary Shares,NASDAQ
 QVCG,QVCG,"QVC Group, Inc. - Common Stock",NASDAQ
 QXL,QXL,Quantum X Labs Inc. - Common Stock,NASDAQ
-RACC,RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ
 RACD,RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ
 RACV,RACV,Research Alliance Corporation V - Ordinary Shares,NASDAQ
 RADX,RADX,Radiopharm Theranostics Limited - American Depositary Shares,NASDAQ
@@ -3488,7 +3487,7 @@ AIG,AIG,"American International Group, Inc. New Common Stock",NYSE
 AII,AII,"American Integrity Insurance Group, Inc. Common Stock",NYSE
 AIIA,AIIA,AI Infrastructure Acquisition Corp. Class A Ordinary Shares,NYSE
 AIM,AIM,AIM ImmunoTech Inc. Common Stock,AMEX
-AIN,AIN,Albany International Corporation Common Stock,NYSE
+AIN,AIN,"Albany Innovative Materials, Inc. Class A Common Stock",NYSE
 AIO,AIO,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,NYSE
 AIR,AIR,AAR Corp. Common Stock,NYSE
 AIRI,AIRI,Air Industries Group Common Stock,AMEX
@@ -3677,7 +3676,7 @@ BE,BE,Bloom Energy Corporation Class A Common Stock,NYSE
 BEBE,BEBE,TGE Value Creative Solutions Corp Class A Ordinary Shares,NYSE
 BEKE,BEKE,KE Holdings Inc American Depositary Shares (each representing three Class A Ordinary Shares),NYSE
 BEN,BEN,"Franklin Templeton, Inc. Common Stock",NYSE
-BEPC,BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,NYSE
+BEP,BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,NYSE
 BESS,BESS,Bimergen Energy Corporation Common Stock,AMEX
 BETA,BETA,"Beta Technologies, Inc. Class A Common Stock",NYSE
 BF-A,BF-A,Brown Forman Inc Class A Common Stock,NYSE
@@ -3807,7 +3806,6 @@ BY,BY,"Byline Bancorp, Inc. Common Stock",NYSE
 BYD,BYD,Boyd Gaming Corporation Common Stock,NYSE
 C,C,"Citigroup, Inc. Common Stock",NYSE
 CAAP,CAAP,Corporacion America Airports SA Common Shares,NYSE
-CABO,CABO,"Cable One, Inc. Common Stock",NYSE
 CACI,CACI,"CACI International, Inc. Class A Common Stock",NYSE
 CAF,CAF,Morgan Stanley China A Share Fund Inc. Common Stock,NYSE
 CAG,CAG,"ConAgra Brands, Inc. Common Stock",NYSE
@@ -4743,7 +4741,6 @@ LUD,LUD,Luda Technology Group Limited Ordinary Shares,AMEX
 LUV,LUV,Southwest Airlines Company Common Stock,NYSE
 LUXE,LUXE,"LuxExperience B.V. American Depositary Shares, each representing one Ordinary Share",NYSE
 LVS,LVS,Las Vegas Sands Corp. Common Stock,NYSE
-LVWR,LVWR,"LiveWire Group, Inc. Common Stock",NYSE
 LW,LW,"Lamb Weston Holdings, Inc. Common Stock",NYSE
 LXU,LXU,"LSB Industries, Inc. Common Stock",NYSE
 LYB,LYB,LyondellBasell Industries NV Ordinary Shares Class A (Netherlands),NYSE
