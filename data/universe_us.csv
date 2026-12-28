@@ -339,6 +339,7 @@ AWRE,AWRE,"Aware, Inc. - Common Stock",NASDAQ
 AXG,AXG,Solowin Holdings - Class A Ordinary Share,NASDAQ
 AXGN,AXGN,"Axogen, Inc. - Common Stock",NASDAQ
 AXIN,AXIN,Axiom Intelligence Acquisition Corp 1 - Class A Ordinary Shares,NASDAQ
+AXMVV,AXMVV,"Axiom Solutions International, Inc. - Common Stock When Issued",NASDAQ
 AXNX,AXNX,Axonex AI Group Limited - Class A Ordinary Shares,NASDAQ
 AXON,AXON,"Axon Enterprise, Inc. - Common Stock",NASDAQ
 AXSM,AXSM,"Axsome Therapeutics, Inc. - Common Stock",NASDAQ
@@ -1142,6 +1143,7 @@ FJDI,FJDI,ARC Group Securities Acquisition I - Class A Ordinary Shares,NASDAQ
 FKWL,FKWL,Franklin Wireless Corp. - common stock,NASDAQ
 FLD,FLD,"Fold Holdings, Inc. - Class A Common Stock",NASDAQ
 FLEX,FLEX,Flex Ltd. - Ordinary Shares,NASDAQ
+FLEXV,FLEXV,Flex Ltd. - Ex Distribution When Issued Ordinary Shares,NASDAQ
 FLGT,FLGT,"Fulgent Genetics, Inc. - Common Stock",NASDAQ
 FLL,FLL,"Full House Resorts, Inc. - Common Stock",NASDAQ
 FLNA,FLNA,"Filana Therapeutics, Inc. - Common Stock",NASDAQ
@@ -2036,6 +2038,7 @@ MTRI,MTRI,"Mentari Therapeutics, Inc. - Common Stock",NASDAQ
 MTRX,MTRX,Matrix Service Company - Common Stock,NASDAQ
 MTSI,MTSI,"MACOM Technology Solutions Holdings, Inc. - Common Stock",NASDAQ
 MTVA,MTVA,MetaVia Inc.  - Common Stock,NASDAQ
+MTXL,MTXL,"Eos SENOLYTIX, Inc.  - Common Stock",NASDAQ
 MU,MU,"Micron Technology, Inc. - Common Stock",NASDAQ
 MUZE,MUZE,Muzero Acquisition Corp - Class A Ordinary Shares,NASDAQ
 MVBF,MVBF,MVB Financial Corp. - Common Stock,NASDAQ
@@ -2500,7 +2503,6 @@ PTON,PTON,"Peloton Interactive, Inc. - Common Stock",NASDAQ
 PTOR,PTOR,Praetorian Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 PTRN,PTRN,Pattern Group Inc. - Series A Common Stock,NASDAQ
 PUBM,PUBM,"PubMatic, Inc. - Class A Common Stock",NASDAQ
-PULM,PULM,"Pulmatrix, Inc. - Common Stock",NASDAQ
 PURR,PURR,Hyperliquid Strategies Inc - Common Stock,NASDAQ
 PUSA,PUSA,Powerus Corporation - Common Stock,NASDAQ
 PVLA,PVLA,"Palvella Therapeutics, Inc. - Common Stock",NASDAQ
@@ -3144,7 +3146,6 @@ UONEK,UONEK,"Urban One, Inc.  - Class D Common Stock",NASDAQ
 UPB,UPB,"Upstream Bio, Inc. - Common Stock",NASDAQ
 UPBD,UPBD,"Upbound Group, Inc. - Common Stock",NASDAQ
 UPC,UPC,Universe Pharmaceuticals Inc - Class A Ordinary Shares,NASDAQ
-UPLD,UPLD,"Upland Software, Inc. - Common Stock",NASDAQ
 UPST,UPST,"Upstart Holdings, Inc. - Common stock",NASDAQ
 UPWK,UPWK,Upwork Inc. - Common Stock,NASDAQ
 UPXI,UPXI,"Upexi, Inc. - Common Stock",NASDAQ
@@ -3612,7 +3613,7 @@ AVY,AVY,Avery Dennison Corporation Common Stock,NYSE
 AWF,AWF,Alliancebernstein Global High Income Fund,NYSE
 AWI,AWI,Armstrong World Industries Inc Common Stock,NYSE
 AWK,AWK,"American Water Works Company, Inc. Common Stock",NYSE
-AWP,AWP,abrdn Global Premier Properties Fund Common Shares of Beneficial Interest,NYSE
+AWP,AWP,Aberdeen World Property Fund Common Shares of Beneficial Interest,NYSE
 AWR,AWR,American States Water Company Common Stock,NYSE
 AWX,AWX,Avalon Holdings Corporation Common Stock,AMEX
 AX,AX,"Axos Financial, Inc. Common Stock",NYSE
@@ -3936,7 +3937,6 @@ COTY,COTY,Coty Inc. Class A Common Stock,NYSE
 COUR,COUR,"Coursera, Inc. Common Stock",NYSE
 CP,CP,Canadian Pacific Kansas City Limited Common Shares,NYSE
 CPA,CPA,"Copa Holdings, S.A. Class A Common Stock",NYSE
-CPAC,CPAC,Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares),NYSE
 CPAY,CPAY,"Corpay, Inc. Common Stock",NYSE
 CPF,CPF,Central Pacific Financial Corp New,NYSE
 CPHI,CPHI,"China Pharma Holdings, Inc. Common Stock",AMEX
