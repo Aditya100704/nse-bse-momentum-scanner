@@ -172,6 +172,7 @@ AMAN,AMAN,Amanat Acquisition Corp - Class A Ordinary Shares,NASDAQ
 AMAT,AMAT,"Applied Materials, Inc. - Common Stock",NASDAQ
 AMBA,AMBA,"Ambarella, Inc. - Ordinary Shares",NASDAQ
 AMBR,AMBR,Amber International Holding Limited - American Depositary Shares,NASDAQ
+AMBX,AMBX,"Ambros Therapeutics, Inc.  - Common Stock",NASDAQ
 AMCI,AMCI,AMC Robotics Corporation - Common Stock,NASDAQ
 AMCX,AMCX,AMC Global Media Inc. - Class A Common Stock,NASDAQ
 AMD,AMD,"Advanced Micro Devices, Inc. - Common Stock",NASDAQ
@@ -977,6 +978,7 @@ EH,EH,EHang Holdings Limited - ADS,NASDAQ
 EHGO,EHGO,Eshallgo International Inc - Class A Ordinary Shares,NASDAQ
 EHLD,EHLD,Euroholdings Ltd. - Common Stock,NASDAQ
 EHTH,EHTH,"eHealth, Inc. - Common Stock",NASDAQ
+EIGQ,EIGQ,"EigenQ Holdings, Inc. - Common Stock",NASDAQ
 EIKN,EIKN,"Eikon Therapeutics, Inc. - Common Stock",NASDAQ
 EJH,EJH,E-Home Household Service Holdings Limited - Ordinary shares,NASDAQ
 ELAB,ELAB,PMGC Holdings Inc. - Common Stock,NASDAQ
@@ -1085,7 +1087,6 @@ FBGL,FBGL,FBS Global Limited - Ordinary Shares,NASDAQ
 FBIO,FBIO,"Fortress Biotech, Inc. - Common Stock",NASDAQ
 FBIZ,FBIZ,"First Business Financial Services, Inc. - Common Stock",NASDAQ
 FBLA,FBLA,"FB Bancorp, Inc. - Common Stock",NASDAQ
-FBLG,FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ
 FBLL,FBLL,Football Manager SPAC Inc. - Class A ordinary shares,NASDAQ
 FBNC,FBNC,First Bancorp - Common Stock,NASDAQ
 FBYD,FBYD,"Falcon's Beyond Global, Inc. - Class A Common Stock",NASDAQ
@@ -1301,6 +1302,7 @@ GLOO,GLOO,"Gloo Holdings, Inc. - Common Stock",NASDAQ
 GLPI,GLPI,"Gaming and Leisure Properties, Inc. - Common Stock",NASDAQ
 GLRE,GLRE,"Greenlight Reinsurance, Ltd. - Class A Ordinary Shares",NASDAQ
 GLSI,GLSI,"Greenwich LifeSciences, Inc. - Common stock",NASDAQ
+GLTK,GLTK,GlobalTech Corporation - Common Stock,NASDAQ
 GLUE,GLUE,"Monte Rosa Therapeutics, Inc. - Common Stock",NASDAQ
 GLXG,GLXG,Galaxy Payroll Group Limited - Class A Ordinary Shares,NASDAQ
 GLXY,GLXY,Galaxy Digital Inc. - Class A common stock,NASDAQ
@@ -1440,7 +1442,6 @@ HOOD,HOOD,"Robinhood Markets, Inc. - Class A Common Stock",NASDAQ
 HOPE,HOPE,"Hope Bancorp, Inc. - Common Stock",NASDAQ
 HOUR,HOUR,"Hour Loop, Inc. - common stock",NASDAQ
 HOVR,HOVR,New Horizon Aircraft Ltd. - Class A Ordinary Shares,NASDAQ
-HOWL,HOWL,"Werewolf Therapeutics, Inc. - Common Stock",NASDAQ
 HPAI,HPAI,Helport AI Limited - Ordinary Shares,NASDAQ
 HPK,HPK,"HighPeak Energy, Inc. - Common Stock",NASDAQ
 HQ,HQ,Horizon Quantum Holdings Ltd. - Class A Ordinary Shares,NASDAQ
@@ -1456,10 +1457,10 @@ HSDT,HSDT,Solana Company - Class A Common Stock,NASDAQ
 HSIC,HSIC,"Henry Schein, Inc. - Common Stock",NASDAQ
 HST,HST,"Host Hotels & Resorts, Inc. - Common Stock",NASDAQ
 HSTM,HSTM,"HealthStream, Inc. - Common Stock",NASDAQ
-HTCO,HTCO,High-Trend International Group - Class A Ordinary Shares,NASDAQ
 HTCR,HTCR,"Heartcore Enterprises, Inc. - Common Stock",NASDAQ
 HTFL,HTFL,"Heartflow, Inc. - Common Stock",NASDAQ
 HTHT,HTHT,H World Group Limited - American Depositary Shares,NASDAQ
+HTI,HTI,High-Trend International Group - Class A Ordinary Shares,NASDAQ
 HTLD,HTLD,"Heartland Express, Inc. - Common Stock",NASDAQ
 HTLM,HTLM,HomesToLife Ltd - Ordinary Shares,NASDAQ
 HTO,HTO,H2O America  - Common Stock,NASDAQ
@@ -2804,7 +2805,7 @@ SKYQ,SKYQ,Sky Quarry Inc. - Common Stock,NASDAQ
 SKYW,SKYW,"SkyWest, Inc. - Common Stock",NASDAQ
 SKYX,SKYX,SKYX Platforms Corp. - Common Stock,NASDAQ
 SLAB,SLAB,"Silicon Laboratories, Inc. - Common Stock",NASDAQ
-SLBT,SLBT,SL Science Holding Limited - Ordinary Shares,NASDAQ
+SLBT,SLBT,SL Science Holding Limited - Class A Ordinary Shares,NASDAQ
 SLDB,SLDB,Solid Biosciences Inc. - Common Stock,NASDAQ
 SLDE,SLDE,"Slide Insurance Holdings, Inc. - Common Stock",NASDAQ
 SLDP,SLDP,"Solid Power, Inc. - Class A Common Stock",NASDAQ
@@ -2827,7 +2828,6 @@ SMMT,SMMT,Summit Therapeutics Inc.  - Common Stock,NASDAQ
 SMPL,SMPL,The Simply Good Foods Company - Common Stock,NASDAQ
 SMSI,SMSI,"Smith Micro Software, Inc. - Common Stock",NASDAQ
 SMTC,SMTC,Semtech Corporation - Common Stock,NASDAQ
-SMTI,SMTI,Sanara MedTech Inc. - Common Stock,NASDAQ
 SMTK,SMTK,"SmartKem, Inc. - Common Stock",NASDAQ
 SMX,SMX,SMX (Security Matters) Public Limited Company - Ordinary Shares,NASDAQ
 SMXT,SMXT,Solarmax Technology Inc. - Common Stock,NASDAQ
@@ -2932,7 +2932,6 @@ SUPN,SUPN,"Supernus, Inc. - Common Stock",NASDAQ
 SUPX,SUPX,SuperX AI Technology Limited - Ordinary Shares,NASDAQ
 SURG,SURG,"SurgePays, Inc. - Common Stock",NASDAQ
 SVA,SVA,"Sinovac Biotech, Ltd. - Ordinary Shares (Antigua/Barbudo)",NASDAQ
-SVAQ,SVAQ,Silicon Valley Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 SVC,SVC,Service Properties Trust - Common Shares of Beneficial Interest,NASDAQ
 SVCC,SVCC,Stellar V Capital Corp. - Class A Ordinary Shares,NASDAQ
 SVCO,SVCO,"Silvaco Group, Inc. - Common Stock",NASDAQ
@@ -3229,7 +3228,6 @@ VRCA,VRCA,Verrica Pharmaceuticals Inc. - Common Stock,NASDAQ
 VRDN,VRDN,"Viridian Therapeutics, Inc.  - Common Stock",NASDAQ
 VREX,VREX,Varex Imaging Corporation - Common Stock,NASDAQ
 VRM,VRM,"Vroom, Inc. - Common Stock",NASDAQ
-VRNS,VRNS,"Varonis Systems, Inc. - Common Stock",NASDAQ
 VRRM,VRRM,Verra Mobility Corporation - Class A Common Stock,NASDAQ
 VRSA,VRSA,Versa Bancorp - Common Stock,NASDAQ
 VRSK,VRSK,"Verisk Analytics, Inc. - Common Stock",NASDAQ
@@ -4633,6 +4631,7 @@ KB,KB,KB Financial Group Inc,NYSE
 KBDC,KBDC,"Kayne Anderson BDC, Inc. Common Stock",NYSE
 KBH,KBH,KB Home Common Stock,NYSE
 KBR,KBR,"KBR, Inc. Common Stock",NYSE
+KBR-V,KBR-V,"KBR, Inc. Common Stock When-Issued",NYSE
 KD,KD,"Kyndryl Holdings, Inc. Common Stock",NYSE
 KEN,KEN,Kenon Holdings Ltd. Ordinary Shares,NYSE
 KEP,KEP,Korea Electric Power Corporation Common Stock,NYSE
@@ -5626,6 +5625,7 @@ TXT,TXT,Textron Inc. Common Stock,NYSE
 TY,TY,Tri Continental Corporation Common Stock,NYSE
 TYG,TYG,Tortoise Energy Infrastructure Corporation Common Stock,NYSE
 TYL,TYL,"Tyler Technologies, Inc. Common Stock",NYSE
+TZIC-V,TZIC-V,"Trinzic, Inc. Common Stock When-Issued",NYSE
 U,U,Unity Software Inc. Common Stock,NYSE
 UA,UA,"Under Armour, Inc. Class C Common Stock",NYSE
 UAA,UAA,"Under Armour, Inc. Class A Common Stock",NYSE
